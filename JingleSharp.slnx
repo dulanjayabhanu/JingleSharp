@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="JingleSharp/JingleSharp.csproj">
+    <BuildType Project="Release" />
+  </Project>
+</Solution>
